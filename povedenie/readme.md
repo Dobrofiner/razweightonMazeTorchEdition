@@ -1,5 +1,5 @@
 # Часть видео с ключевыми моментами
-<video src="povedenie.mp4">Видео на (сайте)[https://dobrofiner.github.io/razweightonMazeTorchEdition/povedenie]</video>
+<video src="povedenie.mp4" width="720" controls>Видео на (сайте)[https://dobrofiner.github.io/razweightonMazeTorchEdition/povedenie]</video>
 Если не видно,то ссылка на сайт (тут)[https://dobrofiner.github.io/razweightonMazeTorchEdition/povedenie]
 # Наблюдения о поведении по видео:
 1.В начале самом может действовать случайно - ведь еще пробует пространство действий, но при том быстро уходит из такого  
